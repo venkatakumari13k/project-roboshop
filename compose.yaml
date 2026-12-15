@@ -38,7 +38,7 @@ services:
       CATALOGUE_PORT: "8080"
   mysql:
     build: ./mysql
-    image: joindevops/mysql:1.0.0
+    image: kumari13/mysql:1.0.0
     container_name: mysql
     environment:
       MYSQL_ROOT_PASSWORD: "RoboShop@1"
